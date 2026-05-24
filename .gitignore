@@ -1,0 +1,30 @@
+# Binarios compilados
+*.exe
+*.out
+data_structures
+
+# Arquivos objeto
+*.o
+
+# Arquivos de debug e mapeamento
+*.map
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Diretórios de IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# MinGW / MSYS2
+*.a
+*.dll
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
